@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeetCode AI Solver</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">LC<span class="accent">AI</span></span>
+      </div>
+      <p class="tagline">AI-powered solutions</p>
+    </header>
+
+    <div class="controls">
+      <div class="lang-select-wrap">
+        <label for="language">Language</label>
+        <select id="language">
+          <option value="python">Python</option>
+          <option value="java">Java</option>
+          <option value="cpp">C++</option>
+          <option value="javascript">JavaScript</option>
+          <option value="typescript">TypeScript</option>
+          <option value="go">Go</option>
+          <option value="rust">Rust</option>
+        </select>
+      </div>
+      <button id="solveBtn" class="btn-solve">
+        <span class="btn-text">Generate Solution</span>
+        <span class="btn-loader" hidden>...</span>
+      </button>
+    </div>
+
+    <div id="problemInfo" class="problem-info" hidden>
+      <div class="problem-title-row">
+        <span class="label">Problem</span>
+        <span id="problemTitle" class="problem-title"></span>
+      </div>
+    </div>
+
+    <div id="errorBox" class="error-box" hidden></div>
+
+    <div id="resultSection" class="result-section" hidden>
+      <div class="complexity-row">
+        <div class="complexity-badge">
+          <span class="c-label">Time</span>
+          <span id="timeComplex" class="c-value"></span>
+        </div>
+        <div class="complexity-badge">
+          <span class="c-label">Space</span>
+          <span id="spaceComplex" class="c-value"></span>
+        </div>
+      </div>
+
+      <div class="code-block">
+        <div class="code-header">
+          <span class="code-lang" id="codeLang">python</span>
+          <div class="code-actions">
+            <button id="copyBtn" class="btn-icon" title="Copy code">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
+              </svg>
+              <span>Copy</span>
+            </button>
+          </div>
+        </div>
+        <pre id="codeOutput" class="code-content"></pre>
+      </div>
+
+      <div class="explanation-block">
+        <div class="exp-header">Explanation</div>
+        <p id="explanationOutput" class="exp-content"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
